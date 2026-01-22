@@ -1,0 +1,2 @@
+Flask==2.2.5
+# (you can lock version or simply use: Flask)
